@@ -11,7 +11,7 @@ This repository documents my journey of strengthening my Java backend developmen
 - [YouTube Playlist – Spring Boot & Spring Framework Full Course](https://www.youtube.com/watch?v=Q04sTEwC7Kg&list=PLEYgx5hMdopw)
 - [Instructor's GitHub Repository](https://github.com/adityatandon15/Spring-Framework-Full-Course)
 
-This repository contains my own implementations, experiments, notes, and project work based on the concepts covered in the course.
+This repository not only contains code from the followed tutorials but my own implementations, experiments, notes, and project work based on the concepts covered in the courses also.
 
 ## Learning Objectives
 
