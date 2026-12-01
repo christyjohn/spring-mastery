@@ -35,6 +35,7 @@ spring-mastery/
 ├── .gitignore
 ││
 ├── 00-build-tools/
+│   ├── maven/
 ├── 01-spring-fundamentals/
 │   ├── dependency-injection/
 │   ├── ioc-container/
