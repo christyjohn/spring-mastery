@@ -14,4 +14,9 @@ public class AppConfig {
     public User createUser() {
         return new User("Christy John", 43);
     }
+
+    @Bean
+    public CartService createCartService() {
+        return new CartService();
+    }
 }

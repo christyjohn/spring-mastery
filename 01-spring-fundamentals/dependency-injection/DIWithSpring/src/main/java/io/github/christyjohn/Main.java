@@ -13,11 +13,11 @@ public class Main {
         OrderService order = context.getBean(OrderService.class);
         order.placeOrder();
 
-        CartService cart = new CartService();
+        CartService cart = context.getBean(CartService.class);
         cart.addToCart();
 
         // Check the @Bean annotated class
-        User christy = context.getBean(User.class);
-        System.out.println(christy.getName() + " - " + "Age: " + christy.getAge());
+        /*User christy = context.getBean(User.class);
+        System.out.println(christy.getName() + " - " + "Age: " + christy.getAge());*/
     }
 }
