@@ -12,5 +12,8 @@ public class Main {
 
         OrderService order = context.getBean(OrderService.class);
         order.placeOrder();
+
+        CartService cart = new CartService();
+        cart.addToCart();
     }
 }
