@@ -15,5 +15,9 @@ public class Main {
 
         CartService cart = new CartService();
         cart.addToCart();
+
+        // Check the @Bean annotated class
+        User christy = context.getBean(User.class);
+        System.out.println(christy.getName() + " - " + "Age: " + christy.getAge());
     }
 }
