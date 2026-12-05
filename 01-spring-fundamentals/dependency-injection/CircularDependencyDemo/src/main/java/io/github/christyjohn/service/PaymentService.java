@@ -5,17 +5,17 @@ import org.springframework.stereotype.Component;
 
 @Component
 public class PaymentService {
-
-    @Autowired
+/*
     OrderService orderService;
 
-    /*public PaymentService(OrderService orderService) {
+    public PaymentService(OrderService orderService) {
         this.orderService = orderService;
     }*/
 
     public void pay() {
         System.out.println("Payment done.");
 
-        orderService.getOrderDetails();
+        // not it's reponnsibility
+        //orderService.getOrderDetails();
     }
 }
